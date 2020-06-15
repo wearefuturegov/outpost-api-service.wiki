@@ -1,6 +1,6 @@
 This endpoint allows you to search the whole list of services for matching results.
 
-This is a partial implementation of this Open Referral UK endpoint.
+This is a partial implementation of [this Open Referral UK endpoint](https://api.porism.com/ServiceDirectoryService/swagger-ui.html#/Services).
 
 ## Request
 
