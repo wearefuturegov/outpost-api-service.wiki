@@ -1,10 +1,8 @@
-## /services
-
 This endpoint allows you to search the whole list of services for matching results.
 
 This is a partial implementation of this Open Referral UK endpoint.
 
-### Request
+## Request
 
 The following query parameters are accepted:
 
@@ -16,7 +14,7 @@ The following query parameters are accepted:
 | `lat=` and `lng=` | As above, but skip the geocoding step.                                                                                                                                             | `lng=-0.78206&lat=51.612687`|
 | `page=` | Move through the results, 20 at a time | `page=2` |
 
-### Example response
+## Example response
 
 ```
 Status: 200 OK
