@@ -4,6 +4,10 @@ This API and its underlying data representation is a partial implementation of t
 
 We’re releasing the data under an [Open Government license](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
+- [Understand how to make requests](/Making-requests)
+- [Search the list of services](/Search-services)
+- [Get a specific services](/Get-a-specific-service)
+
 ## Where does the data come from?
 
 The data comes from three main sources:
