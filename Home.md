@@ -8,7 +8,7 @@ Get started:
 
 1. [Understand how to make requests](/wearefuturegov/outpost-api-service/wiki/Making-requests)
 2. [Search the list of services](/wearefuturegov/outpost-api-service/wiki/Search-services)
-3. [Get a specific services](/wearefuturegov/outpost-api-service/wiki/Get-a-specific-service)
+3. [Get a specific service](/wearefuturegov/outpost-api-service/wiki/Get-a-specific-service)
 
 ## Where does the data come from?
 
