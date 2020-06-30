@@ -26,6 +26,93 @@ Status: 200 OK
 ```
 ```
 {
-    example: "example"
+    "page": 1,
+    "size": 1,
+    "totalPages": 1,
+    "totalElements": 1,
+    "content": [
+        {
+            "id": 3556,
+            "name": "Yvonne Little",
+            "description": "",
+            "url": "",
+            "referral_url": "",
+            "facebook_url": "",
+            "twitter_url": "",
+            "youtube_url": "",
+            "instagram_url": "",
+            "linkedin_url": "",
+            "visible_from": null,
+            "visible_to": null,
+            "min_age": null,
+            "max_age": null,
+            "bccn_member": false,
+            "current_vacancies": false,
+            "pick_up_drop_off_service": false,
+            "needs_referral": false,
+            "free": true,
+            "created_at": "2020-06-29T18:38:13.351Z",
+            "updated_at": "2020-06-30T15:49:50.800Z",
+            "locations": [
+                {
+                    "id": 2858,
+                    "name": "",
+                    "address_1": "16 Worcester Street",
+                    "city": "Aylesbury",
+                    "state_province": "Buckinghamshire",
+                    "postal_code": "HP18 0GP",
+                    "country": "GB",
+                    "google_place_id": null,
+                    "geometry": {
+                        "type": "Point",
+                        "coordinates": [
+                            -0.855807,
+                            51.840749
+                        ]
+                    },
+                    "accessibilities": [
+                        {
+                            "name": "British sign language (bsl)"
+                        },
+                        {
+                            "name": "Hoist"
+                        }
+                    ]
+                }
+            ],
+            "contacts": [],
+            "organisation": {
+                "id": 2678,
+                "name": null,
+                "description": null,
+                "email": null,
+                "url": null
+            },
+            "taxonomies": [
+                {
+                    "name": "Open",
+                    "slug": "open"
+                },
+                {
+                    "name": "Coronavirus status",
+                    "slug": "coronavirus-status"
+                }
+            ],
+            "regular_schedules": [],
+            "cost_options": [],
+            "local_offer": null,
+            "distance_away": null
+        }
+    ]
 }
 ```
+
+### Locations
+Locations have a `geometry` key which will be a [GeoJSON object](https://geojson.io/). At the moment these are all points, but some may eventually represent geographic coverage areas as the dataset evolves.
+
+Locations can also be **masked** in the interests of privacy. A masked location will have less accurate information:
+
+- The street address will be null
+- Only the first part of the postcode will be visible
+- Latitude and longitude values will be rounded to 2 decimal places, reducing their accuracy.
+- The key `mask_exact_address` will be true, so you can handle this case differently in your application.
