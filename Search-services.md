@@ -8,11 +8,15 @@ The following query parameters are accepted:
 
 | Parameter         | Description                                                                                                                                                                        | Example                                    |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|
-| `taxonomies=` | Only returns services in one or more of the supplied taxonomy slugs, separated with a comma. Provide multiple independent groups of taxonomies by repeating the parameter: a result must match at least one value from each independent group to be shown.                                                                                                                | `taxonomies=5-to-7,8-to-11&taxonomy=things-to-do` |
+| `taxonomies=` | Only returns services in one or more of the supplied taxonomy slugs, separated with a comma. Provide multiple **strict** independent groups of taxonomies by repeating the parameter: a result must match at least one value from each independent group to be shown.                                                                                                                | `taxonomies=5-to-7,8-to-11&taxonomy=things-to-do` |
+| `only=` | Further refine the results with special **strict** filters. Provide multiple values separated with a comma.  | `only=free,open-weekends` |
 | `keywords=`| Find services with a match in the name or description. Sorts by relevance.                                                          | `keywords=evening gym`                     |
 | `location=` | Provide a string that can be geocoded into a location within the UK. Will be geocoded and used to sort results by increasing distance from that point. Overrides any existing sort order. | `location=Aylesbury`                   |
 | `lat=` and `lng=` | As above, but skip the geocoding step.                                                                                                                                             | `lng=-0.78206&lat=51.612687`|
-| `page=` | Move through the results, 20 at a time | `page=2` |
+| `page=` | Move through the results | `page=2` |
+| `per_page=` | Modify the number of results per page. Defaults to 20 if not given. | `per_page=10` |
+
+Some filters are **strict**, in that if you provide more than one, services will need to match _all_ the supplied filters to be returned, rather than the normal behaviour, which is one or more.
 
 ## Example response
 
