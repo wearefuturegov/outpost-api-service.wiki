@@ -33,7 +33,7 @@ Status: 200 OK
     "content": [
         {
             "id": 3556,
-            "name": "Yvonne Little",
+            "name": "My Great Service",
             "description": "",
             "url": "",
             "referral_url": "",
@@ -42,8 +42,6 @@ Status: 200 OK
             "youtube_url": "",
             "instagram_url": "",
             "linkedin_url": "",
-            "visible_from": null,
-            "visible_to": null,
             "min_age": null,
             "max_age": null,
             "bccn_member": false,
@@ -57,17 +55,16 @@ Status: 200 OK
                 {
                     "id": 2858,
                     "name": "",
-                    "address_1": "16 Worcester Street",
+                    "address_1": "10 Town Street",
                     "city": "Aylesbury",
                     "state_province": "Buckinghamshire",
-                    "postal_code": "HP18 0GP",
+                    "postal_code": "HP20 1UA",
                     "country": "GB",
-                    "google_place_id": null,
                     "geometry": {
                         "type": "Point",
                         "coordinates": [
-                            -0.855807,
-                            51.840749
+                            -0.835807,
+                            51.940749
                         ]
                     },
                     "accessibilities": [
@@ -106,6 +103,9 @@ Status: 200 OK
     ]
 }
 ```
+
+## Distance away
+If you provide any geographic sort parameters to the API, this will show the straight-line distance away in miles. Otherwise, it will be null.
 
 ### Locations
 Locations have a `geometry` key which will be a [GeoJSON object](https://geojson.io/). At the moment these are all points, but some may eventually represent geographic coverage areas as the dataset evolves.
