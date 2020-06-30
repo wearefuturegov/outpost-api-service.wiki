@@ -107,6 +107,8 @@ Status: 200 OK
 ## Distance away
 If you provide any geographic sort parameters to the API, this will show the straight-line distance away in miles. Otherwise, it will be null.
 
+If the service has more than one location, the distance to the nearest one will be shown.
+
 ### Locations
 Locations have a `geometry` key which will be a [GeoJSON object](https://geojson.io/). At the moment these are all points, but some may eventually represent geographic coverage areas as the dataset evolves.
 
