@@ -69,7 +69,7 @@ Status: 200 OK
                     },
                     "accessibilities": [
                         {
-                            "name": "British sign language (bsl)"
+                            "name": "British sign language"
                         },
                         {
                             "name": "Hoist"
@@ -87,12 +87,14 @@ Status: 200 OK
             },
             "taxonomies": [
                 {
-                    "name": "Open",
-                    "slug": "open"
+                    "id": 10,
+                    "name": "Things to do",
+                    "slug": "things-to-do"
                 },
                 {
-                    "name": "Coronavirus status",
-                    "slug": "coronavirus-status"
+                    "id": 136,
+                    "name": "Outdoor",
+                    "slug": "outdoor"
                 }
             ],
             "regular_schedules": [],
