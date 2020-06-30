@@ -4,6 +4,10 @@ This is a partial implementation of [this Open Referral UK endpoint](https://api
 
 ## Request
 
+```
+/services
+```
+
 The following query parameters are accepted:
 
 | Parameter         | Description                                                                                                                                                                        | Example                                    |
