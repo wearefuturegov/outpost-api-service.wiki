@@ -106,7 +106,7 @@ Status: 200 OK
 }
 ```
 
-## Distance away
+### Distance away
 If you provide any geographic sort parameters to the API, this will show the straight-line distance away in miles. Otherwise, it will be null.
 
 If the service has more than one location, the distance to the nearest one will be shown.
@@ -120,3 +120,6 @@ Locations can also be **masked** in the interests of privacy. A masked location 
 - Only the first part of the postcode will be visible
 - Latitude and longitude values will be rounded to 2 decimal places, reducing their accuracy.
 - The key `mask_exact_address` will be true, so you can handle this case differently in your application.
+
+### Local offer
+For services that are part of the Buckinghamshire local offer, this is an object with details of the SEND provision. Otherwise it is null.
