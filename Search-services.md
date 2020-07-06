@@ -104,11 +104,16 @@ Status: 200 OK
             "regular_schedules": [],
             "cost_options": [],
             "local_offer": null,
-            "distance_away": null
+            "distance_away": null,
+            "score": 0,
         }
     ]
 }
 ```
+
+### Score
+
+If you provide keywords, results will include a score value that represents how well they match your search terms.
 
 ### Distance away
 If you provide any geographic sort parameters to the API, this will show the straight-line distance away in miles. Otherwise, it will be null.
