@@ -104,6 +104,7 @@ Status: 200 OK
             ],
             "regular_schedules": [],
             "cost_options": [],
+            "send_needs": [],
             "local_offer": null,
             "distance_away": null,
             "score": 0,
