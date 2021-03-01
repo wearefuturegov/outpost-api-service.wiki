@@ -16,4 +16,4 @@ The API will always return a JSON body with a valid HTTP status code.
 
 At the moment, the Family Information API needs no authentication tokens or headers. This may change in future.
 
-Requests may be rate-limited in the interests of fair use. If you think you're going to make a lot of requests, contact us to arrange an exception.
+Requests may be rate-limited in the interests of fair use. If you think you're going to make a lot of requests, contact us to make special arrangements.
