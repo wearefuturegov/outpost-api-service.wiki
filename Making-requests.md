@@ -1,7 +1,7 @@
 You can find the API at:
 
 ```
-https://data.family-info.buckinghamshire.gov.uk/api/v1
+https://api.familyinfo.buckinghamshire.gov.uk/api/v1
 ```
 
 You can append each endpoint to this URL.
